@@ -251,14 +251,3 @@ This generates a production-ready build inside `/dist`.
 * OTP login
 
 ---
-
-
-## 📄 License
-
-This project is open source and free to use.
-
----
-
-## 💬 Feedback & Support
-
-Feel free to fork the project, raise issues, or suggest improvements!
