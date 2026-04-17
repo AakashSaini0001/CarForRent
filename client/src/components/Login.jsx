@@ -1,6 +1,7 @@
 import React from 'react'
 import { useAppContext } from '../context/AppContext';
 import toast from 'react-hot-toast';
+const API = import.meta.env.VITE_API_URL || "http://localhost:5000";
 
 const Login = () => {
 
@@ -14,7 +15,7 @@ const Login = () => {
     const onSubmitHandler = async (event)=>{
         try {
             event.preventDefault();
-            const {data} = await axios.post(`/api/user/${state}`, {name, email, password})
+            const {data} = await axios.post(`${API}/api/user/${state}`, {name, email, password})
 
             if (data.success) {
                 navigate('/')
